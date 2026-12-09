@@ -1,0 +1,52 @@
+{
+  "name": "korean-building-register-issue",
+  "version": "1.0.0",
+  "description": "본인 승인으로 건축물대장 초본을 발급받는 Node.js 라이브러리 | Issue a Korean building register extract with the owner's own approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "building-register",
+    "building-ledger",
+    "property-document",
+    "건축물대장",
+    "건축물대장초본",
+    "건축물대장발급",
+    "건물대장",
+    "부동산서류",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_building_register_cho?utm_source=npm&utm_medium=lib&utm_campaign=korean-building-register-issue",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-building-register-issue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-building-register-issue/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
