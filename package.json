@@ -1,6 +1,6 @@
 {
   "name": "korean-building-register-issue",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "본인 승인으로 건축물대장 초본을 발급받는 Node.js 라이브러리 | Issue a Korean building register extract with the owner's own approval.",
   "keywords": [
     "korean",
